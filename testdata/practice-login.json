@@ -1,0 +1,22 @@
+[
+  {
+    "name": "valid credentials",
+    "username": "student",
+    "password": "Password123",
+    "expectedResult": "success"
+  },
+  {
+    "name": "invalid username",
+    "username": "incorrectUser",
+    "password": "Password123",
+    "expectedResult": "error",
+    "expectedMessage": "Your username is invalid!"
+  },
+  {
+    "name": "invalid password",
+    "username": "student",
+    "password": "incorrectPassword",
+    "expectedResult": "error",
+    "expectedMessage": "Your password is invalid!"
+  }
+]
